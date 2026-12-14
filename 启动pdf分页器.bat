@@ -15,4 +15,8 @@ if not exist node_modules (
 
 echo 正在启动 PDF分页器...
 call npm start
-pause
+if errorlevel 1 (
+  echo 启动失败，请查看上方报错信息。
+  pause
+  exit /b 1
+)

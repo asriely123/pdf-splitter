@@ -1,7 +1,7 @@
 {
   "name": "pink-pdf-splitter",
   "productName": "PDF分页器",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "description": "PDF分页器：无水印切割 PDF 的 Windows 桌面小工具",
   "author": "PDF分页器",
   "main": "main.js",
@@ -22,7 +22,8 @@
       "preload.js",
       "lib/**",
       "renderer/**",
-      "assets/**"
+      "assets/icon-24.png",
+      "assets/icon-256.png"
     ],
     "extraResources": [
       {
